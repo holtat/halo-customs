@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Halo Custom Games • Xbox Field Guide</title>
+    <meta
+      name="description"
+      content="26 custom games for Halo 3 and Reach in MCC. Find Xbox gamertags, matching maps and modes, gameplay videos and setup instructions."
+    />
+    <meta name="theme-color" content="#0a1016" />
+    <link rel="canonical" href="https://holtat.github.io/halo-customs/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Halo Custom Games • Xbox Field Guide" />
+    <meta property="og:site_name" content="MCC Field Guide" />
+    <meta property="og:url" content="https://holtat.github.io/halo-customs/" />
+    <meta
+      property="og:description"
+      content="26 Halo 3 and Reach favorites, with gameplay, file shares and Xbox setup instructions."
+    />
+    <meta
+      property="og:image"
+      content="https://holtat.github.io/halo-customs/share.jpg"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://holtat.github.io/halo-customs/share.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image:alt"
+      content="Halo Custom Games — Halo 3 and Reach Xbox field guide"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Halo Custom Games • Xbox Field Guide" />
+    <meta
+      name="twitter:image"
+      content="https://holtat.github.io/halo-customs/share.jpg"
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="apple-touch-icon" href="touch.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="games.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./"
+          ><img src="mark.svg" width="34" height="34" alt="" />MCC
+          <span>FIELD GUIDE</span></a
+        >
+        <nav>
+          <a href="#library">Games</a><a href="#setup">Xbox setup</a
+          ><a href="#sources">Sources</a>
+        </nav>
+        <button class="share" data-share>
+          <svg viewBox="0 0 24 24">
+            <path d="M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2" /></svg
+          >Share
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="eyebrow"><i></i> The Master Chief Collection</div>
+          <h1>Halo Custom Games</h1>
+          <p>
+            Find the right map, game mode and gamertag for your next Halo 3 or
+            Reach game night.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#setup"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M7 6h10q4 0 5 11c0 4-3 4-6 0H8c-3 4-6 4-6 0Q3 6 7 6ZM6 11h4m-2-2v4m7-1h.1M18 10h.1"
+                /></svg
+              >Xbox setup</a
+            ><a href="#library">Browse games ↓</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="library">
+        <div class="heading">
+          <h2>Game library <small>26</small></h2>
+          <label class="search"
+            ><svg viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" /></svg
+            ><input
+              id="query"
+              type="search"
+              placeholder="Search maps, modes or gamertags"
+              aria-label="Search maps, modes or gamertags"
+          /></label>
+        </div>
+        <div class="tools">
+          <div class="tabs">
+            <button data-tab="all" aria-pressed="true">All games</button
+            ><button data-tab="3">Halo 3</button
+            ><button data-tab="Reach">Reach</button
+            ><button data-tab="saved">Saved</button>
+          </div>
+          <div class="selects">
+            <select id="category" aria-label="Game style">
+              <option value="">All styles</option>
+              <option>Racing</option>
+              <option>Vehicles</option>
+              <option>Survival</option></select
+            ><select id="sort" aria-label="Sort games">
+              <option value="picks">Top picks</option>
+              <option value="popular">Most shared</option>
+              <option value="name">A to Z</option>
+            </select>
+          </div>
+        </div>
+        <p id="info" hidden>
+          Ranked by HaloCache’s indexed users for a map version. Copies vary by
+          upload. Counts are a snapshot of circulation, not matches played.
+          Unranked maps appear last.
+        </p>
+        <div id="cards"></div>
+        <noscript
+          >Enable JavaScript to browse the games. Xbox setup and source links
+          are available below.</noscript
+        >
+      </section>
+      <section class="wrap" id="setup">
+        <div class="eyebrow"><i></i> Xbox One &amp; Series X|S</div>
+        <h2>Xbox setup</h2>
+        <p>
+          Install the multiplayer content for Halo 3 or Halo: Reach in MCC
+          first. Sign in and connect to Xbox online services.
+        </p>
+        <ol>
+          <li>
+            <h3>Find the player</h3>
+            In the MCC main menu, press <b>X</b> to open the roster. Select your
+            name, choose <b>Find Player</b> and enter the gamertag on the game
+            card.
+          </li>
+          <li>
+            <h3>Save the map</h3>
+            Open the player’s <b>File Share → Map Variants</b>. Select the exact
+            map and choose <b>Download</b>. Check punctuation and the Halo
+            title.
+          </li>
+          <li>
+            <h3>Save the mode</h3>
+            Return to that file share and open <b>Game Types</b>. Download the
+            matching mode. For standard Infection, use the built-in mode.
+          </li>
+          <li>
+            <h3>Host a game</h3>
+            Open <b>Multiplayer → Custom Multiplayer</b>, choose the correct
+            Halo game and select your saved map and game type. Invite your
+            friends and start.
+          </li>
+        </ol>
+        <details>
+          <summary>Already played it? Skip player search</summary>
+          <p>
+            Open your own <b>My Files</b> or <b>File Share</b>. Under
+            <b>Map Variants → Temporary Files</b>, save the recent map to your
+            private files. Repeat under <b>Game Types</b> for the mode. Do this
+            soon after playing, before temporary files rotate out.
+          </p>
+        </details>
+        <details>
+          <summary>Can I download the whole collection on Xbox?</summary>
+          <p>
+            There’s no supported bulk import I could verify. HaloCache links
+            open a web index. Use the gamertags in MCC to download the files on
+            Xbox. Search a gamertag here to collect multiple games in one visit.
+            Bookmarks only save a list in this browser.
+          </p>
+        </details>
+        <details>
+          <summary>What if a file is missing?</summary>
+          <p>
+            Players can change their shares. Try <b>Halo3Library</b> or
+            <b>ReachLibrary</b>, then check the archive below. For The Train,
+            try <b>Halo 3 Classics</b> or the original <b>THE TRAIN</b> on
+            <b>Tactical Emu487</b> with <b>Zombie TRAIN</b> or
+            <b>Train Zombies</b>.
+          </p>
+        </details>
+      </section>
+      <section class="wrap" id="sources">
+        <h2>Sources</h2>
+        <p>
+          Map and mode names come from public file shares and community
+          archives. Videos marked as related may show a different version.
+        </p>
+        <div class="refs">
+          <a href="https://halocache.com/popular">HaloCache rankings ↗</a
+          ><a
+            href="https://docs.google.com/spreadsheets/d/1SlDOXEMPCvlmFMyTMRntHf5UF3g_zlPnL6oPSEu_8c4/edit?usp=sharing"
+            >File share archive ↗</a
+          ><a href="https://www.reddit.com/r/haloreach/comments/ww355i/"
+            >Archive and Xbox instructions ↗</a
+          ><a href="https://www.reddit.com/r/halo/comments/oda219/"
+            >Temporary files guide ↗</a
+          ><a
+            href="https://archive.forgehub.com/threads/mongoose-getaway.129423/"
+            >Mongoose Getaway creator notes ↗</a
+          ><a href="https://www.youtube.com/watch?v=Qa7Gen6mgTg"
+            >Bonus video · Sniper NASCAR ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      Unofficial fan guide. Halo belongs to Microsoft. Videos belong to their
+      creators.<a href="#">Back to top ↑</a>
+    </footer>
+    <dialog id="player">
+      <div class="bar">
+        <h3></h3>
+        <button aria-label="Close video" id="close">✕</button>
+      </div>
+      <div id="screen"></div>
+      <a target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
